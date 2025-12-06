@@ -1,7 +1,7 @@
 module.exports = {
 	HOST: 'localhost',
 	USER: 'postgres',
-	PASSWORD: '123',
+	PASSWORD: 'ichrak',
 	DB: 'peandb',
 	dialect: 'postgres',
 	pool: {
